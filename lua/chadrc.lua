@@ -20,6 +20,10 @@ M.ui = {
 	statusline = {
 		enabled = false,
 	},
+	tabufline = {
+		enabled = true,
+		lazyload = false, -- always show, even with 1 buffer
+	},
 }
 
 return M
