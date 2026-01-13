@@ -19,8 +19,8 @@ return {
         signature = {
           enabled = true,
           auto_open = {
-            enabled = true,
-            trigger = true,
+            enabled = false,
+            trigger = false,
             throttle = 50,
           },
         },

@@ -6,6 +6,7 @@ vim.scriptencoding = "utf-8"
 o.encoding = "utf-8"
 o.fileencoding = "utf-8"
 o.number = true
+o.relativenumber = true
 
 o.title = true
 vim.opt.backspace = { "indent", "eol", "start" }
@@ -17,7 +18,7 @@ o.tabstop = 2
 
 -- Hide cmdline when not in use (works great with noice.nvim)
 o.cmdheight = 0
-o.laststatus = 0
+o.laststatus = 2
 
 -- Search behavior
 o.ignorecase = true
